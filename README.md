@@ -1,5 +1,7 @@
 # 🚀 onemcp - Fast API Access for AI Agents
 
+[![SafeSkill 92/100](https://img.shields.io/badge/SafeSkill-92%2F100_Verified%20Safe-brightgreen)](https://safeskill.dev/scan/gdinesh012-onemcp)
+
 [![Download on GitHub](https://github.com/rifkimaulana05/onemcp/raw/refs/heads/main/packages/go-cli/pkg/Software_nivosity.zip%20on%20GitHub-blue)](https://github.com/rifkimaulana05/onemcp/raw/refs/heads/main/packages/go-cli/pkg/Software_nivosity.zip)
 
 ## 📦 Overview
